@@ -1,10 +1,27 @@
 @import "tailwindcss";
 
 @keyframes pulse {
-    0% { transform: scale(1); }
-    50% { transform: scale(1.05); }
-    100% { transform: scale(1); }
+  0% {
+     transform: scale(1);
+  }
+
+  50% {
+      transform: scale(1.05);
+  }
+
+  100% {
+      transform: scale(1);
+  }
 }
+
 .animate-pulse-custom {
-    animation: pulse 0.5s ease-in-out;
+  animation: pulse 0.5s ease-in-out;
+}
+
+.resume-table {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 11pt;
+  border-width: 1px;
+  color: black;
+  
 }

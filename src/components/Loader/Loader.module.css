@@ -1,0 +1,12 @@
+
+.loaderIcon {
+  display: inline-block;
+  animation: rotateSteps 2s infinite steps(12);
+  vertical-align: middle;
+}
+
+@keyframes rotateSteps {
+  to {
+    transform: rotate(360deg);
+  }
+}

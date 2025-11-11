@@ -1,0 +1,65 @@
+.fish {
+  position: absolute;
+  font-size: 2.5rem;
+  z-index: 2;
+  user-select: none;
+  animation-timing-function: ease-in-out;
+  animation-iteration-count: infinite;
+}
+
+.fish1 {
+  top: 30%;
+  left: 20%;
+  animation: swimCircle 20s infinite linear;
+}
+
+/* Fish 2 - Figure-eight pattern */
+.fish2 {
+  top: 60%;
+  right: 20%;
+  animation: swimFigureEight 25s infinite linear;
+}
+
+@keyframes swimCircle {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+
+  25% {
+    transform: translate(200px, 150px) rotate(90deg);
+  }
+
+  50% {
+    transform: translate(400px, 0) rotate(180deg);
+  }
+
+  75% {
+    transform: translate(200px, -150px) rotate(270deg);
+  }
+
+  100% {
+    transform: translate(0, 0) rotate(360deg);
+  }
+}
+
+@keyframes swimFigureEight {
+  0% {
+    transform: translate(0, 0) scaleX(1);
+  }
+
+  25% {
+    transform: translate(-200px, 150px) scaleX(1);
+  }
+
+  50% {
+    transform: translate(-400px, 0) scaleX(-1);
+  }
+
+  75% {
+    transform: translate(-200px, -150px) scaleX(-1);
+  }
+
+  100% {
+    transform: translate(0, 0) scaleX(1);
+  }
+}
